@@ -1,0 +1,31 @@
+We are working with pdf files
+Determine files are high quality, if not, improve quality
+determine structured and unstructured text data
+determine metadata
+determine language used in document
+we will store data in csv format
+file names will be based on datetime and name of client
+encrypt proper data
+Utilize something like Google Vision to extract text, then a GPT model or the like to understand the text (trained)
+Validate with human user
+
+Fields that need to be read:
+
+Package Description
+Item Quantity
+Account
+Date
+Invoice Ids
+Currency
+Shipping Location
+Shipping Destination
+Payment Amount
+Package code
+
+Group Currency, Payment Amount, Item Quantity, Package Description, Package Code
+
+Group Shipping Source Address and Shipping Destination Address
+
+Group Account and Date
+
+Note: It is possible that a "total payment" is necessary but it is not on all documents.
